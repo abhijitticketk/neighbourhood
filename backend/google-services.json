@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "235837780679",
+    "project_id": "neighbourhood-2a0a4",
+    "storage_bucket": "neighbourhood-2a0a4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:235837780679:android:e01fb5dfa541a98042c4e2",
+        "android_client_info": {
+          "package_name": "com.neighbourhood.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAbpdzHxOVYE1ZhGMODeR7qOdujaxBy8ww"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
